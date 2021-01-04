@@ -1,0 +1,1 @@
+These Guides are Written by MelodicAlbuild and all the data on them is by me as well. They also all only use the base mod and no modifications to it that might occur later on.
