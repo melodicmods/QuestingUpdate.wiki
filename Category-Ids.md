@@ -11,3 +11,7 @@ AlloyForge | 293AC5131E4D4ED5948FA4482CAD10B6
 Name (Module Categories) | AssetId (GUID)
 --- | ---
 AlloyForge | EAB2EA1154F34FFF8CC74CA0C23ECACD
+
+Name (Production Categories) | AssetId (GUID)
+--- | ---
+AlloyForge | N/A
